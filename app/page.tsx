@@ -13,6 +13,7 @@ import {
   ChevronRight,
   ShoppingCart
 } from 'lucide-react';
+import Link from 'next/link';
 import Image from 'next/image';
 import { products } from '@/lib/mock-data';
 
@@ -262,9 +263,9 @@ export default function Page() {
                   Khám phá các dòng sản phẩm chiến lược mang tính đột phá của chúng tôi, được thiết kế để nâng cao chất lượng cuộc sống.
                 </p>
               </div>
-              <a href="/products" className="text-yellow-400 hover:text-yellow-300 font-semibold flex items-center gap-2 transition-colors">
+              <Link href="/products" className="text-yellow-400 hover:text-yellow-300 font-semibold flex items-center gap-2 transition-colors">
                 Xem tất cả sản phẩm <ArrowRight className="w-4 h-4" />
-              </a>
+              </Link>
             </div>
 
             <div className="grid md:grid-cols-3 gap-8">
@@ -277,7 +278,7 @@ export default function Page() {
                   transition={{ delay: i * 0.1 }}
                   className="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-700 transition-all group flex flex-col"
                 >
-                  <div className="relative aspect-square overflow-hidden bg-slate-800">
+                  <Link href={`/products/${product.id}`} className="relative aspect-square overflow-hidden bg-slate-800 block">
                     <Image 
                       src={product.image} 
                       alt={product.name} 
@@ -288,9 +289,11 @@ export default function Page() {
                     <div className="absolute top-4 right-4 bg-yellow-400 text-slate-950 text-xs font-bold px-3 py-1 rounded-full">
                       Bán chạy
                     </div>
-                  </div>
+                  </Link>
                   <div className="p-6 flex flex-col flex-1">
-                    <h3 className="text-xl font-bold mb-2 group-hover:text-sky-400 transition-colors">{product.name}</h3>
+                    <Link href={`/products/${product.id}`}>
+                      <h3 className="text-xl font-bold mb-2 group-hover:text-sky-400 transition-colors">{product.name}</h3>
+                    </Link>
                     <p className="text-slate-400 text-sm mb-4 flex-1">{product.description}</p>
                     <div className="flex items-center justify-between mt-auto pt-4 border-t border-slate-800">
                       <span className="text-lg font-bold text-white">{product.price.toLocaleString('vi-VN')} ₫</span>
