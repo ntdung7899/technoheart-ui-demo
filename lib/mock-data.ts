@@ -1,0 +1,62 @@
+export const categories = [
+  { id: 'health', name: 'Thực phẩm bảo vệ sức khoẻ', slug: 'thuc-pham-bao-ve-suc-khoe' },
+  { id: 'personal-care', name: 'Chăm sóc cá nhân', slug: 'cham-soc-ca-nhan' },
+  { id: 'electronics', name: 'Thiết bị điện tử', slug: 'thiet-bi-dien-tu' },
+];
+
+export const products = [
+  {
+    id: '1',
+    name: 'Viên uống bổ sung Omega-3',
+    category: 'health',
+    price: 450000,
+    image: 'https://picsum.photos/400/400?random=10',
+    description: 'Hỗ trợ tim mạch và trí não, chiết xuất từ cá hồi tự nhiên.',
+    isStrategic: true,
+  },
+  {
+    id: '2',
+    name: 'Vitamin C 1000mg',
+    category: 'health',
+    price: 250000,
+    image: 'https://picsum.photos/400/400?random=11',
+    description: 'Tăng cường sức đề kháng, bảo vệ cơ thể khỏi các tác nhân gây hại.',
+    isStrategic: false,
+  },
+  {
+    id: '3',
+    name: 'Sữa rửa mặt tạo bọt',
+    category: 'personal-care',
+    price: 180000,
+    image: 'https://picsum.photos/400/400?random=12',
+    description: 'Làm sạch sâu, dịu nhẹ cho mọi loại da.',
+    isStrategic: true,
+  },
+  {
+    id: '4',
+    name: 'Kem dưỡng ẩm ban đêm',
+    category: 'personal-care',
+    price: 320000,
+    image: 'https://picsum.photos/400/400?random=13',
+    description: 'Cấp ẩm chuyên sâu, phục hồi da trong lúc ngủ.',
+    isStrategic: false,
+  },
+  {
+    id: '5',
+    name: 'Đồng hồ thông minh TechSci',
+    category: 'electronics',
+    price: 2500000,
+    image: 'https://picsum.photos/400/400?random=14',
+    description: 'Theo dõi nhịp tim, giấc ngủ và các chỉ số sức khỏe liên tục.',
+    isStrategic: true,
+  },
+  {
+    id: '6',
+    name: 'Tai nghe chống ồn chủ động',
+    category: 'electronics',
+    price: 1800000,
+    image: 'https://picsum.photos/400/400?random=15',
+    description: 'Trải nghiệm âm thanh tuyệt đỉnh, không bị làm phiền bởi tiếng ồn.',
+    isStrategic: false,
+  },
+];
